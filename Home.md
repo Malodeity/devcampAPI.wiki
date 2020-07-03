@@ -87,6 +87,7 @@ o	Admin Only
 9.	Users can only be made admin by updating the database field manually
 
 Security
+
 •	Encrypt passwords and reset tokens
 •	Prevent cross site scripting – XSS
 •	Prevent NoSQL injections
@@ -96,6 +97,7 @@ Security
 •	User cors to make API public (for now)
 
 Documentation
+
 •	Using Postman to create documentation
 •	Use docgen to create HTML file from Postman
 •	Add html files as the / route for the api
