@@ -85,3 +85,17 @@ o	Separate route to update password
 8.	User CRUD
 o	Admin Only
 9.	Users can only be made admin by updating the database field manually
+
+Security
+•	Encrypt passwords and reset tokens
+•	Prevent cross site scripting – XSS
+•	Prevent NoSQL injections
+•	Add a rate limit for requests of 100 requests per 10 minutes
+•	Protect against http param pollution
+•	Add headers for security (helmet)
+•	User cors to make API public (for now)
+
+Documentation
+•	Using Postman to create documentation
+•	Use docgen to create HTML file from Postman
+•	Add html files as the / route for the api
