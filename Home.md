@@ -88,13 +88,13 @@ o	Admin Only
 
 Security
 
-1.Encrypt passwords and reset tokens
-2.Prevent cross site scripting – XSS
-3.Prevent NoSQL injections
-4.Add a rate limit for requests of 100 requests per 10 minutes
-5.Protect against http param pollution
-6.Add headers for security (helmet)
-7.User cors to make API public (for now)
+1. Encrypt passwords and reset tokens
+2. Prevent cross site scripting – XSS
+3. Prevent NoSQL injections
+4. Add a rate limit for requests of 100 requests per 10 minutes
+5. Protect against http param pollution
+6. Add headers for security (helmet)
+7. User cors to make API public (for now)
 
 Documentation
 
