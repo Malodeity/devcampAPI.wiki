@@ -88,16 +88,16 @@ o	Admin Only
 
 Security
 
-•	Encrypt passwords and reset tokens
-•	Prevent cross site scripting – XSS
-•	Prevent NoSQL injections
-•	Add a rate limit for requests of 100 requests per 10 minutes
-•	Protect against http param pollution
-•	Add headers for security (helmet)
-•	User cors to make API public (for now)
+1.Encrypt passwords and reset tokens
+2.Prevent cross site scripting – XSS
+3.Prevent NoSQL injections
+4.Add a rate limit for requests of 100 requests per 10 minutes
+5.Protect against http param pollution
+6.Add headers for security (helmet)
+7.User cors to make API public (for now)
 
 Documentation
 
-•	Using Postman to create documentation
-•	Use docgen to create HTML file from Postman
-•	Add html files as the / route for the api
+1. Using Postman to create documentation
+2. Use docgen to create HTML file from Postman
+3. Add html files as the / route for the api
